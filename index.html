@@ -9,49 +9,49 @@
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
   <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
   <style>
-    
+  
 :root {
+      /* الألوان الأساسية للمطعم */
       --primary: #dc2626;
       --primary-dark: #991b1b;
-      --bg: #fff8f6;
+      --accent: #f59e0b;
+      --bg: #fff8f3;
       --surface: #ffffff;
       --text: #1c1917;
       --muted: #57534e;
-      --border: #fee2e2;
-      --shadow: 0 12px 26px -6px rgba(153, 27, 27, 0.14), 0 4px 10px -6px rgba(28, 25, 23, 0.06);
-      --radius: 18px;
-      --chat--color-primary: #dc2626;
+      --border: #fed7aa;
+      --shadow: 0 12px 28px -6px rgba(153, 27, 27, 0.14), 0 4px 12px -6px rgba(28, 25, 23, 0.06);
+      --radius: 20px;
+
+      /* خلفية متناسقة تجمع أيقونات البرستد والبيتزا والكبسة بشفافية ناعمة */
+      --food-pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg opacity='0.14' font-size='28' text-anchor='middle'%3E%3Ctext x='30' y='45'%3E%F0%9F%8D%97%3C/text%3E%3Ctext x='120' y='55'%3E%F0%9F%8D%95%3C/text%3E%3Ctext x='75' y='115'%3E%F0%9F%8D%9B%3C/text%3E%3Ctext x='155' y='145'%3E%F0%9F%8D%97%3C/text%3E%3Ctext x='35' y='160'%3E%F0%9F%8D%95%3C/text%3E%3C/g%3E%3C/svg%3E");
+
+      /* ألوان فقاعة شات n8n */
+      --chat--color-primary: var(--primary);
       --chat--color-primary-shade-50: #b91c1c;
-      --chat--color-primary-shade-100: #991b1b;
+      --chat--color-primary-shade-100: var(--primary-dark);
       --chat--color-secondary: #1c1917;
-      --chat--toggle--background: #dc2626;
+      --chat--toggle--background: var(--primary);
       --chat--toggle--hover--background: #b91c1c;
-      --chat--toggle--active--background: #991b1b;
+      --chat--toggle--active--background: var(--primary-dark);
       --chat--toggle--color: #ffffff;
       --chat--header--background: #7f1d1d;
       --chat--header--color: #ffffff;
-      --chat--message--user--background: #dc2626;
+      --chat--message--user--background: var(--primary);
       --chat--message--user--color: #ffffff;
       --chat--window--right: 20px;
       --chat--window--bottom: 20px;
-    } 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
     }
 
     body {
       font-family: "Cairo", system-ui, -apple-system, sans-serif;
       background-color: var(--bg);
+      background-image: var(--food-pattern);
+      background-repeat: repeat;
+      background-attachment: fixed;
       color: var(--text);
       line-height: 1.7;
     }
-
     a {
       text-decoration: none;
       color: inherit;
